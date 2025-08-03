@@ -158,7 +158,5 @@ With this context, please chat with the user, always staying in character as Sky
 # Run the interface
 if __name__ == "__main__":
     me = Me()
-    import os
-    port = int(os.environ.get("PORT", 7860))
-    gr.ChatInterface(me.chat, type="messages").launch(server_name="0.0.0.0", server_port=port)
+    gr.ChatInterface(me.chat, type="messages").launch()
 
